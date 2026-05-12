@@ -2,7 +2,7 @@
 
 Personal portfolio website for **Giselle Freitas**, Business Intelligence Analyst specializing in Power BI, KPI dashboards, and data-driven strategy.
 
-**Live:** [gisellefreitasmoura.github.io/portfolio](https://GiselleFM.github.io/portfolio)
+**Live:** [gisellefm.github.io/portfolio](https://gisellefm.github.io/portfolio)
 
 ---
 
